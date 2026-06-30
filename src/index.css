@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+
+  /* ===========================
+     CSU BRAND COLORS
+  =========================== */
+
+  --color-primary: #006B3F;
+  --color-primary-hover: #0A8A55;
+
+  --color-secondary: #FFC72C;
+
+  /* ===========================
+     BACKGROUND
+  =========================== */
+
+  --color-background: #07150E;
+
+  --color-surface: #0F2318;
+
+  --color-card: #123022;
+
+  /* ===========================
+     TEXT
+  =========================== */
+
+  --color-text: #FFFFFF;
+
+  --color-text-muted: #B8C6BF;
+
+  /* ===========================
+     BORDERS
+  =========================== */
+
+  --color-border: #1B3B2C;
+
+  /* ===========================
+     STATUS
+  =========================== */
+
+  --color-success: #23C16B;
+
+  --color-error: #E5484D;
+
+  /* ===========================
+     BORDER RADIUS
+  =========================== */
+
+  --radius-sm: 8px;
+
+  --radius-md: 12px;
+
+  --radius-lg: 16px;
+
+  --radius-xl: 24px;
+}
