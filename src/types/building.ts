@@ -1,11 +1,17 @@
 export interface Building {
-  id: number;
-  name: string;
-  code: string;
-  description: string;
-  floors: number;
-  image: string;
-  model: string;
-  latitude: number;
- longitude: number;
+
+    id: number;
+
+    name: string;
+
+    type: string;
+
+    year: string;
+
+    condition: string;
+
+    area: number;
+
+    height: number;
+
 }
